@@ -1,0 +1,31 @@
+{
+  "product": "WacRig",
+  "version": "5.0.0-rc6",
+  "releaseChannel": "rc6",
+  "softwareChecksPassed": true,
+  "physicalValidation": false,
+  "allPerformanceTargetsMet": false,
+  "library": "library-500-rc6.sqlite3",
+  "rollback": {
+    "release": "5.0.0-rc5",
+    "executableSHA256": "cbc1dd319d9c57fd58176ddc352d749a6a499f29a4e50e4ac8a1165aa0ec191d"
+  },
+  "executableSHA256": "f6ca1f101fb7d189a1c2bc51f89f477bed4c02bb030451c562f56dc14d55d66f",
+  "archives": {
+    "WacRig-5.0.0-rc6-x64.zip": 870,
+    "WacRig-5.0.0-rc6-codigo.zip": 3117,
+    "WacRig-5.0.0-rc6-evidencias.zip": 19
+  },
+  "files": {
+    "runtime.json": "351e417afeeed4a7355eefc6fc89059a6810434958923e2b083188edf9473f1f",
+    "session.json": "cf1d3e92ed28684bedfaa7f065db0cad312d3cc4b932fa793fdb3609dc8a642d",
+    "Studio-4-Build.png": "2666a4973de309909383a2c6fde500dc57ee9c3d94ba532eb81205772edd13a3",
+    "Studio-4-Dark.png": "9fac82bd9024a14bd324e6a9cd7738a1b828ea08254121c789b2ca6805859156",
+    "Studio-4-Light.png": "eab1013f45eb7568ca991e8dfbe786aadc74ef581fffada5e75825297a682c35",
+    "Studio-4-Play.png": "5c99ba9f81f8ef3d3000ef8306c148a31398194f4633f210e51d7b17d0fb6660",
+    "VERSAO.md": "7b23019e50a2f65547b1040f702c311215f38fc731f9a5e74a49f8f1a8b76e71",
+    "WacRig-5.0.0-rc6-codigo.zip": "3f64e2e573f309fa9d6dcf33749830d993abb7055a0f56c6e75be112be957992",
+    "WacRig-5.0.0-rc6-evidencias.zip": "b35693487f7a9c18ee484e91ea8b4ca00faa633241af2e16cfc0f2886cc0054c",
+    "WacRig-5.0.0-rc6-x64.zip": "63facf62bf1d8fe552cf6ccd4b02fea3e8935fee8bfbdf2a7b994a191c2de8bd"
+  }
+}

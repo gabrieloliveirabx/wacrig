@@ -1,0 +1,176 @@
+{
+  "version": "5.0.0-rc6",
+  "ok": true,
+  "created": "2026-12-30T18:37:28.095167-03:00",
+  "sha256": "f6ca1f101fb7d189a1c2bc51f89f477bed4c02bb030451c562f56dc14d55d66f",
+  "rollback": "cbc1dd319d9c57fd58176ddc352d749a6a499f29a4e50e4ac8a1165aa0ec191d",
+  "files": 870,
+  "shortcuts": 4,
+  "localOnly": true,
+  "secondsByTest": {
+    "tests506": 2.02,
+    "native506": 8.264999999999418,
+    "launch506": 7.156999999991967,
+    "states506": 2.2,
+    "flows506": 7.1624523,
+    "routes506": 4.792,
+    "views506": 5.0274313,
+    "preserved506": 0.5567689999999997,
+    "catalog": 21.926,
+    "probes": 22.803
+  },
+  "nativeCases": 66,
+  "unitTests": 65,
+  "interactions": 32,
+  "modes": {
+    "controls": [
+      [
+        0,
+        9,
+        2,
+        10
+      ],
+      [
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        3
+      ],
+      [
+        4,
+        10,
+        1,
+        8
+      ],
+      [
+        4,
+        10,
+        1,
+        9
+      ],
+      [
+        6,
+        10,
+        0,
+        0
+      ],
+      [
+        6,
+        11,
+        1,
+        8
+      ],
+      [
+        6,
+        11,
+        1,
+        9
+      ],
+      [
+        15,
+        3,
+        2,
+        5
+      ],
+      [
+        189,
+        2,
+        1,
+        6
+      ],
+      [
+        189,
+        2,
+        1,
+        7
+      ],
+      [
+        322,
+        5,
+        0,
+        10
+      ],
+      [
+        386,
+        5,
+        1,
+        8
+      ],
+      [
+        386,
+        5,
+        1,
+        9
+      ],
+      [
+        386,
+        5,
+        2,
+        10
+      ],
+      [
+        386,
+        5,
+        2,
+        11
+      ],
+      [
+        390,
+        10,
+        4,
+        12
+      ]
+    ],
+    "loops": [
+      [
+        61,
+        6
+      ],
+      [
+        193,
+        6
+      ],
+      [
+        341,
+        6
+      ]
+    ],
+    "ctl": true,
+    "errors": [],
+    "muted": true,
+    "seconds": 2.2,
+    "ok": true
+  },
+  "devices": 509,
+  "initialFields": 2960,
+  "specialFields": 7,
+  "switchTargets": 41,
+  "sessionPreserved": true,
+  "screens": 7,
+  "dsp": {
+    "identicalToRC5": true,
+    "sha256": "c15ddff28e92fa2e0062ae9d6bfc50ff6634971a96e5efcdf91695e531915968",
+    "checks": 1891,
+    "callbacks": 72525,
+    "allocations": 0,
+    "reclaims": 0
+  },
+  "limits": [
+    "No physical input, output, loopback or live latency measurement",
+    "No external plug-in binary was opened",
+    "Localized controls were sampled automatically, not every text was reviewed manually",
+    "No live set was modified"
+  ]
+}
